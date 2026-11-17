@@ -4,7 +4,7 @@
 
 **Agendamento online, painel da equipe e BI para uma barbearia de bairro real, perto do Grajaú, zona sul de São Paulo.**
 
-[🌐 **Ver o site no ar**](https://barbershop-do-gui.onrender.com/servicos.html) · [📂 Repositório](https://github.com/maxgodoydev/BarberShop-Do-Gui) · [📚 Documentação](#-documentação)
+[🌐 **Ver o site no ar**](https://barbershop-do-gui.onrender.com) · [📂 Repositório](https://github.com/maxgodoydev/BarberShop-Do-Gui) · [📚 Documentação](#-documentação)
 
 ![Java 21](https://img.shields.io/badge/Java-21-orange) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-4.1-6DB33F) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Supabase-336791) ![Python](https://img.shields.io/badge/Python-Pandas-3776AB) ![Power BI](https://img.shields.io/badge/Power_BI-DAX-F2C811) ![Render](https://img.shields.io/badge/Deploy-Render-46E3B7)
 
